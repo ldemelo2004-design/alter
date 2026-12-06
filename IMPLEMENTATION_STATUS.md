@@ -1,3 +1,10 @@
+# ALTER — current delivery status (2026-12-06)
+
+**Dedicated backend:** gyewvmhzcymoisaggqij, São Paulo, ACTIVE_HEALTHY. Four migrations applied (core, profile_media, sync_contacts, notifications_presence). 15/15 app tables RLS-enabled; private storage bucket alter-profile (JPEG <=1 MiB); anonymous contact, match, notifications and sync denied; authenticated direct private schema access and sync writes denied. Realtime publication includes public.alter_sync. CI runs 1–4, 6–7 confirmed success. Later commits pending validation. No other app changed or paid service authorized.
+
+**Remaining release blockers:** GitHub Pages deployment not run (workflow opt-in); auth Site URL, redirect allowlist and custom SMTP must be configured in dashboard, then real account and recovery verified. LiveKit server token issuance, TURN, call consent/termination, and two-device validation absent; video remains disabled. No complete geographic catalog, proximity, localization, moderation admin/appeals, account deletion/export, final 3D/photo assets, full browser/accessibility/performance/security audits. Existing signed photo URLs expire within 90 seconds, not instantaneous revocation. Definer RPC advisor warnings require review; no-policy private RLS tables intentional. No claim that all 32 engines are finished.
+
+## Historical milestones (superseded environment status)
 # ALTER status — foundation + database contract
 
 This is NOT a completed application. No backend project provisioned; migrations not applied to hosted Supabase. CI is pending. All claims below refer to committed code, not production verification.
