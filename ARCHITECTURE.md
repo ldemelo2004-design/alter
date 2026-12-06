@@ -1,0 +1,2 @@
+# Architecture
+React shell + core.ts + api.ts; independent Supabase RPCs, private schema, RLS and explicit grants. PostgreSQL coordinates membership and consent transactionally. Current transport is polling, not Realtime. Media is unavailable and visibly disabled. SQL test harness is disposable PostgreSQL, not an actual Supabase auth test. The initial lock is globally serialized; replace with partitioned coordination before scale. No private conversations transferred after transient session. See master for remaining engine contracts.

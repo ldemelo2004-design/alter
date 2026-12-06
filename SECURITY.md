@@ -1,0 +1,2 @@
+# Initial controls
+Only authenticated RPC execution; private schema inaccessible to clients; server enforces age, pair authorization, membership and blocks. No browser service key. Security definer RPCs have fixed empty search_path and explicitly scoped privileges; require Supabase advisor and penetration review before launch. Reports are stored but review/appeals not implemented. Retention cleanup, verification, abuse throttling, account deletion and moderation staffing remain mandatory blockers. Never claim E2EE.

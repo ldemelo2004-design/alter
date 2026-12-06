@@ -1,2 +1,40 @@
-# Status — foundation milestone
-Not a production release. E01/E05/E13/E16/E17/E18/E19/E20/E26/E27/E29/E30 partial code, IMPLEMENTED_UNVERIFIED; E02/E03/E04/E06/E07/E10/E12/E21/E25 client contracts only, IN_PROGRESS. E08/E09/E11/E14/E15/E22/E23/E24/E28/E31/E32 NOT_STARTED or BLOCKED by provider and backend work. P00–P26 and A01–A20 not yet verified. No independent Supabase project authorized; LiveKit and TURN unconfigured; no real calls or accounts. No other repositories or projects altered. Brand mark is an original vector approximation; approved photorealistic material and individual photography pending. No production data or fake users. CI outcome pending.
+# ALTER status — foundation + database contract
+
+This is NOT a completed application. No backend project provisioned; migrations not applied to hosted Supabase. CI is pending. All claims below refer to committed code, not production verification.
+
+| Engine | State | Evidence / gap |
+|---|---|---|
+| E01 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E02 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E03 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E04 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E05 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E06 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E07 | NOT_STARTED | Remaining requirements in master directive |
+| E08 | BLOCKED | LiveKit/TURN configuration and real device validation required |
+| E09 | NOT_STARTED | Remaining requirements in master directive |
+| E10 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E11 | NOT_STARTED | Remaining requirements in master directive |
+| E12 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E13 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E14 | NOT_STARTED | Remaining requirements in master directive |
+| E15 | NOT_STARTED | Remaining requirements in master directive |
+| E16 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E17 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E18 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E19 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E20 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E21 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E22 | NOT_STARTED | Remaining requirements in master directive |
+| E23 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E24 | NOT_STARTED | Remaining requirements in master directive |
+| E25 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E26 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E27 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E28 | NOT_STARTED | Remaining requirements in master directive |
+| E29 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E30 | IN_PROGRESS | Initial code/contracts; incomplete, not hosted or fully tested |
+| E31 | NOT_STARTED | Remaining requirements in master directive |
+| E32 | NOT_STARTED | Remaining requirements in master directive |
+
+P00–P26 and A01–A20: not verified; see master directive. SQL integration suite uses isolated PostgreSQL auth stubs, not a hosted Supabase or two actual devices. Global transaction lock is a scaling constraint. No geography, media uploads, localization catalogs, real RTC, websocket subscriptions, full moderation UI, contact requests, notification system, service worker, production audit, or physical-device verification yet. SVG mark is an approximation of approved chrome sculpture, not final photorealistic asset. No other apps touched.
