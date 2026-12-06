@@ -1,0 +1,2 @@
+# Deployment
+Independent ALTER Supabase only. Configure public repository variables VITE_ALTER_SUPABASE_URL and VITE_ALTER_SUPABASE_PUBLISHABLE_KEY, with modern publishable key only. Auth site URL and redirect allowlist must match the final HTTPS Pages URL, and public signup requires working SMTP. No Vercel deployment or paid resources authorized. CI currently tests and builds, does not deploy. GitHub Pages workflow will require Pages source GitHub Actions. No database migration has run yet.
