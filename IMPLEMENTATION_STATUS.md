@@ -60,3 +60,6 @@ Persisted private notification events for messages/requests/acceptance; notifica
 
 ## Experience and PWA milestone
 Added match-reveal motion tied to actual session state (own photo and peer initial), first-gesture audio unlock correction, preference conflict refresh, generated public-asset-only offline service worker, update prompt deferred during active/queued sessions. No private API caching. Install and browser update behavior still needs device verification. Hosted migrations core, profile_media, sync_contacts, notifications_presence applied, 15/15 relevant tables RLS enabled, Realtime table in publication. CI 6 passed; subsequent runs pending.
+
+## Reference-led visual correction
+Rebuilt homepage, live hub, optical ring, brand assets, navigation, portrait discovery, conversation rows and profile layout. Preserved real backend handlers and current media blockers. No DB changes. CI and Pages verification pending; external browser could not reach site from inspection environment. SVG art is a vector approximation of chrome, not final 3D render.
