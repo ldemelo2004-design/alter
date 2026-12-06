@@ -1,0 +1,2 @@
+# Current verification
+npm test tests filter validation, revision monotonicity, adult boundary, active-session rule, countdown/retry. npm run build checks TS and Vite bundle. PostgreSQL service CI runs bootstrap stubs then core migration and isolated transaction tests for two-account match, consent privacy, message idempotence and grants. No production fixtures. Full Supabase Auth, live media, two-device, RLS API, accessibility, browser and visual verification still required. See A01–A20 in master.

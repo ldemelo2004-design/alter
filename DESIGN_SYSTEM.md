@@ -1,0 +1,2 @@
+# ALTER Optical Industrial Design System
+Void #080A0D, graphite #14181F, alloy #1C232D, silver #D8E0E9, optical #F6F8FC, electric #2785FF, focus #76B6FF. Custom vector arc symbol and line icons; metallic primary CTA, controlled optical rings, responsive four-tab app shell. SVG is an approximation of the approved chrome sculpture; final photo/3D assets and visual regression pending. No reference collage used as a fake screen. Dark theme only so far; accessibility and light theme gates remain open.

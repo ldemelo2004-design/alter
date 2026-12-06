@@ -38,3 +38,6 @@ This is NOT a completed application. No backend project provisioned; migrations 
 | E32 | NOT_STARTED | Remaining requirements in master directive |
 
 P00–P26 and A01–A20: not verified; see master directive. SQL integration suite uses isolated PostgreSQL auth stubs, not a hosted Supabase or two actual devices. Global transaction lock is a scaling constraint. No geography, media uploads, localization catalogs, real RTC, websocket subscriptions, full moderation UI, contact requests, notification system, service worker, production audit, or physical-device verification yet. SVG mark is an approximation of approved chrome sculpture, not final photorealistic asset. No other apps touched.
+
+## Media and preview milestone
+Added LiveKit browser adapter (not wired to active calls; server token/termination absent), explicit local camera preflight, report UI, device-local sound preferences, basic focus trap and visual viewport keyboard handling. No real media connection tested. Added opt-in Pages workflow (not enabled or published). Remaining scope and acceptance gates unchanged. CI pending for this commit.
