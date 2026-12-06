@@ -47,3 +47,6 @@ E11/E20 initial JPEG compression, private storage policy, four revision-controll
 
 ## Dedicated hosted project and contacts
 ALTER project gyewvmhzcymoisaggqij ACTIVE_HEALTHY, core and profile_media applied, 11/11 private tables RLS enabled, private JPEG bucket verified, anonymous match denied. CI runs 1–4 succeeded. Added user-scoped Realtime invalidation, contact request/decision, privacy, archive, unread and previews. Realtime subscription delivery and full user journeys remain unverified. Auth URL/SMTP not configured through available integration. Advisors report intentional private no-policy tables and authenticated definer RPC warnings; review remains necessary. No other project modified.
+
+## Notification and privacy milestone
+Persisted private notification events for messages/requests/acceptance; notification UI, read state, real presence flag, list/unblock users. New isolated tests for request privacy, acceptance, archival, own-user sync RLS and block/unblock. No push notifications or complete preferences yet; no real device verification. Auth SMTP/redirect remains manual. CI pending.

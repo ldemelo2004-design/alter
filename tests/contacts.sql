@@ -1,0 +1,31 @@
+\set ON_ERROR_STOP on
+begin;
+insert into auth.users values ('00000000-0000-0000-0000-000000000031'),('00000000-0000-0000-0000-000000000032');
+set local role authenticated;
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000031',true);
+select public.save_profile('Sender','sender','2000-01-01','man','',array['pt'],array['music']);
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000032',true);
+select public.save_profile('Recipient','recipient','2000-01-01','woman','',array['pt'],array['music']);
+select public.save_privacy(true,'closed');
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000031',true);
+do $$begin begin perform public.request_contact('00000000-0000-0000-0000-000000000032');raise exception 'Privacy failed' using errcode='XX001';exception when sqlstate 'P0001' then null;end;end$$;
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000032',true);
+select public.save_privacy(true,'request');
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000031',true);
+select public.request_contact('00000000-0000-0000-0000-000000000032');
+do $$begin if jsonb_array_length(public.list_threads())<>0 then raise exception 'Unaccepted request created conversation';end if;end$$;
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000032',true);
+do $$declare req uuid;tid uuid;begin
+if jsonb_array_length(public.list_notifications())<>1 then raise exception 'Missing notification';end if;
+req:=(public.list_contact_requests()->0->>'id')::uuid;
+tid:=(public.decide_contact(req,true)->>'threadId')::uuid;
+if tid is null then raise exception 'No thread';end if;
+perform public.set_thread_state(tid,true,true);
+if (public.list_threads()->0->>'archived')::boolean is not true then raise exception 'Archive failed';end if;
+perform public.read_notifications();if public.list_notifications()->0->>'read_at' is null then raise exception 'Notification unread';end if;
+if exists(select 1 from public.alter_sync where user_id<>'00000000-0000-0000-0000-000000000032') then raise exception 'Sync privacy failed';end if;
+end$$;
+select public.block_person('00000000-0000-0000-0000-000000000031');
+do $$begin if jsonb_array_length(public.list_threads())<>0 then raise exception 'Blocked thread exposed';end if;if jsonb_array_length(public.list_blocks())<>1 then raise exception 'Block not listed';end if;end$$;
+select public.unblock_person('00000000-0000-0000-0000-000000000031');
+rollback;
