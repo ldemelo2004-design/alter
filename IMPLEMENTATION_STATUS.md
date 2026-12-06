@@ -50,3 +50,6 @@ ALTER project gyewvmhzcymoisaggqij ACTIVE_HEALTHY, core and profile_media applie
 
 ## Notification and privacy milestone
 Persisted private notification events for messages/requests/acceptance; notification UI, read state, real presence flag, list/unblock users. New isolated tests for request privacy, acceptance, archival, own-user sync RLS and block/unblock. No push notifications or complete preferences yet; no real device verification. Auth SMTP/redirect remains manual. CI pending.
+
+## Experience and PWA milestone
+Added match-reveal motion tied to actual session state (own photo and peer initial), first-gesture audio unlock correction, preference conflict refresh, generated public-asset-only offline service worker, update prompt deferred during active/queued sessions. No private API caching. Install and browser update behavior still needs device verification. Hosted migrations core, profile_media, sync_contacts, notifications_presence applied, 15/15 relevant tables RLS enabled, Realtime table in publication. CI 6 passed; subsequent runs pending.
