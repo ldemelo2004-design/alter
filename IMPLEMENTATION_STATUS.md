@@ -44,3 +44,6 @@ Added LiveKit browser adapter (not wired to active calls; server token/terminati
 
 ## Profile media milestone
 E11/E20 initial JPEG compression, private storage policy, four revision-controlled photo slots, real upload/replace/remove and signed URLs added. SQL test covers read permissions, blocked viewer and reference-safe deletion using storage stubs. Requires actual hosted Storage validation. Existing signed URLs can remain valid up to 90 seconds after blocking; immediate revocation requires a stricter delivery architecture, a release blocker. No server-side byte inspection, crop UI, video uploads, orphan sweeper or physical-device tests yet. CI pending.
+
+## Dedicated hosted project and contacts
+ALTER project gyewvmhzcymoisaggqij ACTIVE_HEALTHY, core and profile_media applied, 11/11 private tables RLS enabled, private JPEG bucket verified, anonymous match denied. CI runs 1–4 succeeded. Added user-scoped Realtime invalidation, contact request/decision, privacy, archive, unread and previews. Realtime subscription delivery and full user journeys remain unverified. Auth URL/SMTP not configured through available integration. Advisors report intentional private no-policy tables and authenticated definer RPC warnings; review remains necessary. No other project modified.

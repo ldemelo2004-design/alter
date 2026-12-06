@@ -28,4 +28,4 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm test
       - run: npm run build
-      - run: psql -h localhost -U postgres -d alter_test -v ON_ERROR_STOP=1 -f tests/bootstrap.sql -f supabase/migrations/20261206030000_core.sql -f supabase/migrations/20261206031000_profile_media.sql -f tests/core.sql -f tests/media.sql
+      - run: psql -h localhost -U postgres -d alter_test -v ON_ERROR_STOP=1 -f tests/bootstrap.sql -f supabase/migrations/20261206030000_core.sql -f supabase/migrations/20261206031000_profile_media.sql -f supabase/migrations/20261206072000_sync_contacts.sql -f tests/core.sql -f tests/media.sql
