@@ -41,3 +41,6 @@ P00–P26 and A01–A20: not verified; see master directive. SQL integration sui
 
 ## Media and preview milestone
 Added LiveKit browser adapter (not wired to active calls; server token/termination absent), explicit local camera preflight, report UI, device-local sound preferences, basic focus trap and visual viewport keyboard handling. No real media connection tested. Added opt-in Pages workflow (not enabled or published). Remaining scope and acceptance gates unchanged. CI pending for this commit.
+
+## Profile media milestone
+E11/E20 initial JPEG compression, private storage policy, four revision-controlled photo slots, real upload/replace/remove and signed URLs added. SQL test covers read permissions, blocked viewer and reference-safe deletion using storage stubs. Requires actual hosted Storage validation. Existing signed URLs can remain valid up to 90 seconds after blocking; immediate revocation requires a stricter delivery architecture, a release blocker. No server-side byte inspection, crop UI, video uploads, orphan sweeper or physical-device tests yet. CI pending.
